@@ -35,6 +35,6 @@ Hipótesis alternativa (H1): Sí hay diferencia en las proporciones de conversi�
 Sin embargo, aunque hay diferencias estadísticamente signifícativas, las tasas de conversion más altas se presentaron en el grupo control A, por lo que no recomendamos el nuevo sistema que se implemento para el grupo B.
 Dos observaciones a tener en cuenta, uno, la prueba fue lanzada en fin de año cuando los hábitos de consumo cambian y no sabemos si el nuevo sistema fue diseñado para temporadas o para compras habituales, y dos, como mencione al inicio, es que no obtuvimos el número minímo de participantes para la prueba, esto pudo impactar en:
 
--La potencia estadística del test
--La precisión de las estimaciones
--La capacidad de detectar diferencias reales entre grupos
+- La potencia estadística del test
+- La precisión de las estimaciones
+- La capacidad de detectar diferencias reales entre grupos
